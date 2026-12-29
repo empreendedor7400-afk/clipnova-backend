@@ -1,0 +1,10 @@
+{
+  "name": "clipnova-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor de download de ficheiros MP4/WEBM diretos para o ClipNova",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "license": "UNLICENSED"
+}
